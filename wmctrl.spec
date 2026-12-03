@@ -1,10 +1,10 @@
 
 Name:		wmctrl
 Version:	1.07
-Release:	8
+Release:	9
 License:	GPLv2+
 Group:		System/X11
-Url:		https://sweb.cz/tripie/utils/wmctrl/
+Url:		https://github.com/Conservatory/wmctrl
 Source:		%name-%version.tar.bz2
 Patch0:         http://ftp.de.debian.org/debian/pool/main/w/wmctrl/wmctrl_1.07-6.diff.gz
 Patch1:         wmctrl-sticky-workspace.patch
